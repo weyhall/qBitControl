@@ -21,6 +21,8 @@ struct TorrentDetailsView: View {
     var body: some View {
         VStack {
             let view = List {
+                TorrentMediaDetailsSection(torrentName: viewModel.torrent.name)
+
                 Section(header: Text("Management")) {
                     if viewModel.isPaused() {
                         Button { viewModel.toggleTorrentPause() } label: { Label("Resume Task", systemImage: "play.fill") }

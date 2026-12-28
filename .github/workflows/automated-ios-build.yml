@@ -11,6 +11,7 @@ on:
 
 jobs:
   build:
+    if: github.repository == 'Michael-128/qBitControl'
     runs-on: macos-26
     steps:
     - uses: actions/checkout@v3

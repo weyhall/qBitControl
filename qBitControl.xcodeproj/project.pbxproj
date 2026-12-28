@@ -140,6 +140,14 @@
 		90EF6A5D29093142001E9F75 /* SmoothProgressBar.swift in Sources */ = {isa = PBXBuildFile; fileRef = 90EF6A5D29093142001E9F74 /* SmoothProgressBar.swift */; };
 		90FA253629190D0400DC8F0B /* FileNodeClass.swift in Sources */ = {isa = PBXBuildFile; fileRef = 90FA253529190D0400DC8F0B /* FileNodeClass.swift */; };
 		90FF93472C8707BF001CDCE4 /* AppInfo.swift in Sources */ = {isa = PBXBuildFile; fileRef = 90FF93462C8707BF001CDCE4 /* AppInfo.swift */; };
+		A1B2C3D42F00000100000001 /* MediaInfo.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D42F00000200000001 /* MediaInfo.swift */; };
+		A1B2C3D42F00000100000002 /* TorrentNameParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D42F00000200000002 /* TorrentNameParser.swift */; };
+		A1B2C3D42F00000100000003 /* MediaInfoSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D42F00000200000003 /* MediaInfoSettings.swift */; };
+		A1B2C3D42F00000100000004 /* TMDBService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D42F00000200000004 /* TMDBService.swift */; };
+		A1B2C3D42F00000100000005 /* MediaPosterView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D42F00000200000005 /* MediaPosterView.swift */; };
+		A1B2C3D42F00000100000006 /* TorrentMediaCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D42F00000200000006 /* TorrentMediaCardView.swift */; };
+		A1B2C3D42F00000100000007 /* MediaInfoSettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D42F00000200000007 /* MediaInfoSettingsView.swift */; };
+		A1B2C3D42F00000100000008 /* TorrentNameParserTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D42F00000200000008 /* TorrentNameParserTests.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -298,6 +306,14 @@
 		90FA253529190D0400DC8F0B /* FileNodeClass.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FileNodeClass.swift; sourceTree = "<group>"; };
 		90FF93462C8707BF001CDCE4 /* AppInfo.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppInfo.swift; sourceTree = "<group>"; };
 		CE421B2E2BD7A9C800225FC1 /* qBitControl.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = qBitControl.entitlements; sourceTree = "<group>"; };
+		A1B2C3D42F00000200000001 /* MediaInfo.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MediaInfo.swift; sourceTree = "<group>"; };
+		A1B2C3D42F00000200000002 /* TorrentNameParser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TorrentNameParser.swift; sourceTree = "<group>"; };
+		A1B2C3D42F00000200000003 /* MediaInfoSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MediaInfoSettings.swift; sourceTree = "<group>"; };
+		A1B2C3D42F00000200000004 /* TMDBService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TMDBService.swift; sourceTree = "<group>"; };
+		A1B2C3D42F00000200000005 /* MediaPosterView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MediaPosterView.swift; sourceTree = "<group>"; };
+		A1B2C3D42F00000200000006 /* TorrentMediaCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TorrentMediaCardView.swift; sourceTree = "<group>"; };
+		A1B2C3D42F00000200000007 /* MediaInfoSettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MediaInfoSettingsView.swift; sourceTree = "<group>"; };
+		A1B2C3D42F00000200000008 /* TorrentNameParserTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TorrentNameParserTests.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -411,6 +427,7 @@
 				901AC21D3003AC4900DFD12A /* SeedingLimitOption.swift */,
 				901AC21F300426A700DFD12A /* ShareLimitAction.swift */,
 				901AC225300695DC00DFD12A /* TorrentFilterStrategy.swift */,
+				A1B2C3D42F00000200000001 /* MediaInfo.swift */,
 			);
 			path = Models;
 			sourceTree = "<group>";
@@ -435,6 +452,7 @@
 				90726B372CDA22190032993E /* ServersView.swift */,
 				905463223009498A003755CD /* SettingsView.swift */,
 				905463243009525B003755CD /* View+ServerSheet.swift */,
+				A1B2C3D42F00000200000007 /* MediaInfoSettingsView.swift */,
 			);
 			path = ServersViews;
 			sourceTree = "<group>";
@@ -453,6 +471,8 @@
 				905284972D457618000EB12C /* ChangeTagsView.swift */,
 				907023352CDA6592007B2199 /* ChangePathView.swift */,
 				909EE5AA2CDD3B51002403DF /* ConnectionBannerView.swift */,
+				A1B2C3D42F00000200000005 /* MediaPosterView.swift */,
+				A1B2C3D42F00000200000006 /* TorrentMediaCardView.swift */,
 			);
 			path = Components;
 			sourceTree = "<group>";
@@ -527,6 +547,9 @@
 			isa = PBXGroup;
 			children = (
 				90726B892CDA22190032993F /* TorrentFormatter.swift */,
+				A1B2C3D42F00000200000002 /* TorrentNameParser.swift */,
+				A1B2C3D42F00000200000003 /* MediaInfoSettings.swift */,
+				A1B2C3D42F00000200000004 /* TMDBService.swift */,
 			);
 			path = Helpers;
 			sourceTree = "<group>";
@@ -657,6 +680,7 @@
 				90546326300959DC003755CD /* ServersHelperTests.swift */,
 				90546328300959E9003755CD /* ServerAddViewModelTests.swift */,
 				9054632A300959EB003755CD /* TabItemTests.swift */,
+				A1B2C3D42F00000200000008 /* TorrentNameParserTests.swift */,
 			);
 			path = qBitControlTests;
 			sourceTree = "<group>";
@@ -809,6 +833,13 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				A1B2C3D42F00000100000001 /* MediaInfo.swift in Sources */,
+				A1B2C3D42F00000100000002 /* TorrentNameParser.swift in Sources */,
+				A1B2C3D42F00000100000003 /* MediaInfoSettings.swift in Sources */,
+				A1B2C3D42F00000100000004 /* TMDBService.swift in Sources */,
+				A1B2C3D42F00000100000005 /* MediaPosterView.swift in Sources */,
+				A1B2C3D42F00000100000006 /* TorrentMediaCardView.swift in Sources */,
+				A1B2C3D42F00000100000007 /* MediaInfoSettingsView.swift in Sources */,
 				90EF6A5D29093142001E9F75 /* SmoothProgressBar.swift in Sources */,
 				90EF6A5D29093142001E9F71 /* TorrentSortOption.swift in Sources */,
 				90EF6A5D29093142001E9F73 /* TorrentFilterOption.swift in Sources */,
@@ -929,6 +960,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				A1B2C3D42F00000100000008 /* TorrentNameParserTests.swift in Sources */,
 				90EF6A4F29093142001E9EFE /* TorrentCacheManagerTests.swift in Sources */,
 				90EF6A4F29093142001E9EFC /* TorrentListHelperViewModelTests.swift in Sources */,
 				9054632B300959EB003755CD /* TabItemTests.swift in Sources */,

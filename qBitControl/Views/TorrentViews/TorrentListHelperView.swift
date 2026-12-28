@@ -77,7 +77,8 @@ struct TorrentListHelperView: View {
                 upspeed: torrent.upspeed,
                 ratio: torrent.ratio,
                 size: torrent.size,
-                eta: torrent.eta
+                eta: torrent.eta,
+                showMediaCard: false
             )
         }
         .onTapGesture {

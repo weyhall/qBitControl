@@ -16,6 +16,7 @@ struct TorrentRowView: View, Equatable {
     let ratio: Float
     let size: Int64
     let eta: Int
+    var showMediaCard: Bool = true
     
     static func == (lhs: TorrentRowView, rhs: TorrentRowView) -> Bool {
         return lhs.name == rhs.name &&
@@ -25,7 +26,8 @@ struct TorrentRowView: View, Equatable {
                lhs.upspeed == rhs.upspeed &&
                lhs.ratio == rhs.ratio &&
                lhs.size == rhs.size &&
-               lhs.eta == rhs.eta
+               lhs.eta == rhs.eta &&
+               lhs.showMediaCard == rhs.showMediaCard
     }
     
     var formatter: TorrentFormatting = TorrentFormatter()
@@ -117,6 +119,10 @@ struct TorrentRowView: View, Equatable {
                 .font(.caption)
                 .padding(.top, 1)
                 .lineLimit(1)
+
+            if showMediaCard {
+                TorrentMediaCardView(torrentName: name, style: .compact)
+            }
         }
     }
 }

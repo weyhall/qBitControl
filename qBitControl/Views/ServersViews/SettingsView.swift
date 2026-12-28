@@ -30,6 +30,11 @@ struct SettingsView: View {
 
                 Section(header: Text("App")) {
                     NavigationLink {
+                        MediaInfoSettingsView()
+                    } label: {
+                        Label("Media Info", systemImage: "film")
+                    }
+                    NavigationLink {
                         LogViewerView()
                     } label: {
                         Label("Logs", systemImage: "doc.text")
